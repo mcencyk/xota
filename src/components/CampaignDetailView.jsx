@@ -1085,7 +1085,7 @@ export default function CampaignDetailView({ campaign, onBack }) {
           <div style={{
             width: 28, height: 28, borderRadius: '50%',
             border: '2px solid rgba(128,176,200,0.15)', borderTopColor: '#28a0c8',
-            animation: 'gvuSpin 0.85s linear infinite',
+            animation: 'xotaSpin 0.85s linear infinite',
           }} />
           <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
             {LOAD_STEPS_REFRESH.map((s, i) => (
@@ -1127,7 +1127,7 @@ export default function CampaignDetailView({ campaign, onBack }) {
           <div style={{
             width: 28, height: 28, borderRadius: '50%',
             border: '2px solid rgba(128,176,200,0.15)', borderTopColor: '#28a0c8',
-            animation: 'gvuSpin 0.85s linear infinite',
+            animation: 'xotaSpin 0.85s linear infinite',
           }} />
           <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
             {LOAD_STEPS_BACK.map((s, i) => (
