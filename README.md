@@ -18,4 +18,4 @@ React + Vite implementation of the **XOTA** dashboard — a fleet campaign manag
 
 ## Live preview
 
-[mcencyk.github.io/VUpdate](https://mcencyk.github.io/VUpdate/)
+[mcencyk.github.io/xota](https://mcencyk.github.io/xota/)
