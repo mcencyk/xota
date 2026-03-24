@@ -172,6 +172,7 @@ export default function App() {
   const [loginError, setLoginError] = useState(false);
   const [showErrorToast, setShowErrorToast] = useState(false);
   const [toastKey, setToastKey] = useState(0);
+  const [showWelcome, setShowWelcome] = useState(false);
   const [showTutorial, setShowTutorial] = useState(false);
 
   function handleBrandChange(newBrand) {
@@ -229,7 +230,7 @@ export default function App() {
         setLoggedIn(true);
         requestAnimationFrame(() => requestAnimationFrame(() => {
           setDashVisible(true);
-          setShowTutorial(true);
+          setShowWelcome(true);
         }));
       }, 3200);
     }, 380);
@@ -261,7 +262,14 @@ export default function App() {
     }
     return (
       <div style={{ opacity: dashVisible ? 1 : 0, transition: 'opacity 0.4s ease', width: '100%', height: '100%' }}>
-        <DashboardView activeBrand={activeBrand} onBrandChange={handleBrandChange} onLogout={handleLogout} showTutorial={showTutorial} onTutorialDone={() => setShowTutorial(false)} onShowGuide={() => setShowTutorial(true)} />
+        <DashboardView
+          activeBrand={activeBrand} onBrandChange={handleBrandChange} onLogout={handleLogout}
+          showWelcome={showWelcome}
+          onWelcomeDone={() => { setShowWelcome(false); setShowTutorial(true); }}
+          showTutorial={showTutorial}
+          onTutorialDone={() => setShowTutorial(false)}
+          onShowGuide={() => { setShowWelcome(false); setShowTutorial(true); }}
+        />
       </div>
     );
   }
